@@ -148,6 +148,7 @@ Copy-paste this row at the **end of the table** and fill your details:
 | <img src="https://github.com/SriRamkunamsetty.png?size=80" width="48" alt="SriRamkunamsetty avatar"> | **Mohan Sriram Kunamsetty** | 2nd-year B.Tech student at QIS College of Engineering and Technology, full-stack developer interested in web apps and open source. | [@SriRamkunamsetty](https://github.com/SriRamkunamsetty) |
 | <img src="https://github.com/devansh-bansal23.png?size=80" width="48" alt="devansh-bansal23 avatar"> | **Devansh Bansal** | BTech second year student interested in technology, programming and open-source development | [@devansh-bansal23](https://github.com/devansh-bansal23) |
 
+| <img src="https://github.com/VincentciusRafael.png?size=80" width="48" alt="VincentciusRafael avatar"> | **Vincentcius Rafael** | Undergraduate Information Systems student exploring full-stack development, AI, and open source. | [@VincentciusRafael](https://github.com/VincentciusRafael) |
 
 ---
 
